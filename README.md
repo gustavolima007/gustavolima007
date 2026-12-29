@@ -10,4 +10,7 @@ Dev e DBA (Oracle/PostgreSQL) construindo agentes de IA que não derrubam produ�
 
 **Também aqui:** [oracle-dba](https://github.com/gustavolima007/oracle-dba) · Bússola de Valor (análise fundamentalista, repo privado)
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-lima-007/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Lima-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-lima-007/)
+[![GitHub](https://img.shields.io/badge/GitHub-gustavolima007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gustavolima007)
+
+![Contribuições](https://github-readme-streak-stats.herokuapp.com/?user=gustavolima007&theme=dark&hide_border=true&background=0A1A14&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
