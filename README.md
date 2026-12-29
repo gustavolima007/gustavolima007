@@ -14,3 +14,5 @@ Dev e DBA (Oracle/PostgreSQL) construindo agentes de IA que não derrubam produ�
 [![GitHub](https://img.shields.io/badge/GitHub-gustavolima007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gustavolima007)
 
 ![Contribuições](https://github-readme-streak-stats.herokuapp.com/?user=gustavolima007&theme=dark&hide_border=true&background=0A1A14&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
+![Stats](https://github-readme-stats.vercel.app/api?username=gustavolima007&show_icons=true&theme=dark&hide_border=true&bg_color=0A1A14&title_color=D4AF37&icon_color=D4AF37&text_color=F5F5F0)
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=gustavolima007&layout=compact&theme=dark&hide_border=true&bg_color=0A1A14&title_color=D4AF37&text_color=F5F5F0)
