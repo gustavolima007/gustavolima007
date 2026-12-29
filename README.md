@@ -1,6 +1,8 @@
+![Gustavo Lima](banner.webp)
+
 # Gustavo Lima
 
-Sou DBA Oracle no Oba Hortifruti. Meu dia a dia é PL/SQL, tuning e performance: query lenta, lock travando a operação, aquele UPDATE que alguém rodou sem WHERE e agora precisa desfazer sem piorar.
+Sou Dev e DBA, trabalho com banco Oracle e PostgreSQL no Oba Hortifruti. Meu dia a dia é PL/SQL, tuning e performance: query lenta, lock travando a operação, aquele UPDATE que alguém rodou sem WHERE e agora precisa desfazer sem piorar.
 
 Fora do trabalho eu construo coisa com agentes de IA. Uso bots de código (Codex) com issue fechada e critério de aceite claro — o bot escreve, eu reviso o diff e o merge é sempre decisão minha. Aprendi do jeito difícil que fila overnight sem revisão vira bagunça de 20 mil linhas.
 
