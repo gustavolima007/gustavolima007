@@ -5,7 +5,7 @@
 Dev and DBA (Oracle/PostgreSQL) building AI agents that don't take production down — author of Enterprise Agent Skills and SQL Safety & Tuning, with public benchmarks and open methodology. Databases don't forgive haste.
 
 **My agent skills**
-- [Enterprise Agent Skills](https://github.com/gustavolima007/enterprise-agent-skills) — skill pack in a pipeline for enterprise teams to adapt to their house rules.
+- [Enterprise Agent Skills](https://github.com/gustavolima007/enterprise-agent-skills) [![Listed in Awesome AI Plugins](https://img.shields.io/badge/Listed_in-Awesome_AI_Plugins-blue?style=flat-square)](https://github.com/hashgraph-online/awesome-ai-plugins) [![HOL Registry](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dgustavolima007%252Fenterprise-agent-skills%26metric%3Dtrust)](https://hol.org/registry/plugins/gustavolima007%2Fenterprise-agent-skills) — skill pack in a pipeline for enterprise teams to adapt to their house rules.
 - [SQL Safety & Tuning](https://github.com/gustavolima007/sql-safety-and-tuning) — safe writes without UPDATE without WHERE + tuning without changing results.
 
 **Also here:** [oracle-dba](https://github.com/gustavolima007/oracle-dba) · Bússola de Valor (fundamental analysis tool, private repo)
