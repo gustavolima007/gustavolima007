@@ -4,7 +4,7 @@
 
 Dev and DBA (Oracle/PostgreSQL) building AI agents that don't take production down — author of Enterprise Agent Skills and SQL Safety & Tuning, with public benchmarks and open methodology. Databases don't forgive haste.
 
-**My skills**
+**My agent skills**
 - [Enterprise Agent Skills](https://github.com/gustavolima007/enterprise-agent-skills) — skill pack in a pipeline for enterprise teams to adapt to their house rules.
 - [SQL Safety & Tuning](https://github.com/gustavolima007/sql-safety-and-tuning) — safe writes without UPDATE without WHERE + tuning without changing results.
 
@@ -12,6 +12,7 @@ Dev and DBA (Oracle/PostgreSQL) building AI agents that don't take production do
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Lima-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-lima-007/)
 [![GitHub](https://img.shields.io/badge/GitHub-gustavolima007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gustavolima007)
+[![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
 
 ![Contributions](https://github-readme-streak-stats.herokuapp.com/?user=gustavolima007&theme=dark&hide_border=true&background=0A1A14&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
 
